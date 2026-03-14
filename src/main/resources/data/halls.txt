@@ -1,0 +1,4 @@
+H001|Grand Auditorium|Auditorium|1000|300.0|Available
+H002|Crystal Banquet Hall|Banquet Hall|300|100.0|Available
+H003|Executive Meeting Room A|Meeting Room|30|50.0|Available
+H004|Executive Meeting Room B|Meeting Room|30|50.0|Available

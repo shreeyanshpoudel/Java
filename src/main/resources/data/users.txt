@@ -1,0 +1,4 @@
+U001|Admin User|admin@gmail.com|admin123|Administrator|Active|ST001|2023-01-01
+U002|Shree Yansh|shree@gmail.com|sched123|Scheduler|Active|ST002|2023-01-01
+U003|Sarah Lee|sarah@gmail.com|mgr123|Manager|Active|ST003|2023-01-01
+U004|Alice Wong|alice@gmail.com|cust123|Customer|Active|0123456789|Kathmandu|2024-01-01
